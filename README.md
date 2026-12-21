@@ -1,36 +1,50 @@
-<p align="center">
-  <img src="./banner.jpeg" width="100%" height="280" alt="Banner">
-</p>
+<img src="./banner.jpeg" width="100%" height="220" alt="Banner">
+
+<h3 align="center">"I have no special talent. I am only passionately curious." — Albert Einstein</h3>
+
+---
+
+<img src="./coffee.png" align="right" width="230" alt="Café">
+
+### Sobre Mim
+
+Olá! Me chamo Fernanda Lourenço. Sou graduanda em Análise e Desenvolvimento de Sistemas e trabalho do front-end ao back-end.
+
+- **Acadêmico:** cursando Análise e Desenvolvimento de Sistemas (5º semestre).
+- **Profissional:** estagiária de desenvolvimento.
+- **Na prática:** aplicações web, apps mobile, APIs REST e banco de dados.
+
+<br clear="right">
+
+---
+
+### Tech Stack & Ferramentas
+
+**Back-end & Banco de Dados**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![API REST](https://img.shields.io/badge/API_REST-222222?style=for-the-badge)
+
+**Front-end & Mobile**
+
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/REACT-222222?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/REACT_NATIVE-222222?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+---
+
+### Atividade no GitHub
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/fernanda-lourenco1"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:fernandalourennco01@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandaLourennco&layout=compact&theme=dark&locale=pt-br" alt="Linguagens mais usadas">
 </p>
 
-<table width="100%">
-  <tr>
-    <td colspan="2">
-      <h3><i>› Olá! Me chamo Fernanda ✧˖°.*</i></h3>
-    </td>
-  </tr>
-  <tr>
-    <td width="68%" valign="middle">
-      <p><b>Desenvolvedora Full Stack</b></p>
-      <p>Sou graduanda em <b>Análise e Desenvolvimento de Sistemas</b> e atuo como <b>estagiária de desenvolvimento</b>.</p>
-      <p>Trabalho do front-end ao back-end: crio interfaces com <b>React.js</b> e <b>JavaScript</b>, aplicativos com <b>React Native</b> e sistemas com <b>PHP/Laravel</b> e <b>Python</b>.</p>
-      <p>Também tenho experiência com banco de dados <b>MySQL</b> e com <b>APIs REST</b>.</p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./lateral.png" width="250" alt="Imagem lateral">
-    </td>
-  </tr>
-</table>
+---
 
-<h3 align="center">Tecnologias</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,react,python" alt="PHP, Laravel, MySQL, JavaScript, React e Python">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
-  <img src="https://img.shields.io/badge/API_REST-0d1117?style=for-the-badge" alt="API REST">
-</p>
+### Conecte-se Comigo
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fernanda-lourenco1)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fernandalourennco01@gmail.com)
