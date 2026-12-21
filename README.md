@@ -4,7 +4,7 @@
 
 ---
 
-<img src="./coffee.png" align="right" width="230" alt="Café">
+<img src="./coffee.png" align="right" width="180" alt="Café">
 
 ### Sobre Mim
 
