@@ -1,6 +1,7 @@
 <img src="./banner.jpeg" width="100%" height="220" alt="Banner">
 
-<h3 align="center">"I have no special talent. I am only passionately curious." — Albert Einstein</h3>
+<h3 align="center"><em>"I have no special talent. I am only passionately curious."</em> — Albert Einstein</h3>
+
 
 ---
 
