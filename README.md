@@ -1,37 +1,36 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Banner">
+  <img src="./banner.jpeg" width="100%" alt="Banner">
 </p>
 
 <p align="center">
-  <a href="https://SEU-SITE.com"><img src="https://img.shields.io/badge/PORTFÓLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
-  <a href="https://linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:SEU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://LINK-DO-CURRICULO"><img src="https://img.shields.io/badge/CURRÍCULO-0d1117?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Currículo"></a>
+  <a href="https://www.linkedin.com/in/fernanda-lourenco1"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:fernandalourennco01@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 <table width="100%">
   <tr>
     <td colspan="2">
-      <h3>› Olá! Eu sou SEU NOME 👋</h3>
+      <h3><i>› Olá! Me chamo Fernanda Lourenço</i></h3>
     </td>
   </tr>
   <tr>
     <td width="68%" valign="middle">
-      <p><b>SEU CARGO & SUA ÁREA</b> (Turma de 2027)</p>
-      <p>Moro em <b>SUA CIDADE</b> e sou apaixonado por criar aplicações web minimalistas, rápidas e automações eficientes.</p>
-      <p>Atualmente estou focado no <b>PROJETO 1</b> (o que ele faz) e no <b>PROJETO 2</b> (o que ele faz).</p>
+      <p><b>Desenvolvedora Full Stack</b></p>
+      <p>Sou graduanda em <b>Análise e Desenvolvimento de Sistemas</b> e atuo como <b>estagiária de desenvolvimento</b>.</p>
+      <p>Trabalho do front-end ao back-end: crio interfaces com <b>React.js</b> e <b>JavaScript</b>, aplicativos com <b>React Native</b> e sistemas com <b>PHP/Laravel</b> e <b>Python</b>.</p>
+      <p>Também tenho experiência com banco de dados <b>MySQL</b> e com <b>APIs REST</b>.</p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./lateral.png" width="180" alt="Imagem lateral">
+      <img src="./lateral.png" width="250" alt="Imagem lateral">
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="./divisor.png" width="100%" alt="">
-</p>
-
 <h3 align="center">Tecnologias</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,ts,tailwind,nodejs,python,git,github" alt="React, JavaScript, TypeScript, Tailwind, Node.js, Python, Git e GitHub">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,react,python" alt="PHP, Laravel, MySQL, JavaScript, React e Python">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/API_REST-0d1117?style=for-the-badge" alt="API REST">
 </p>
