@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpeg" width="100%" alt="Banner">
+  <img src="./banner.jpeg" width="100%" height="240" alt="Banner">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 <table width="100%">
   <tr>
     <td colspan="2">
-      <h3><i>› Olá! Me chamo Fernanda Lourenço</i></h3>
+      <h3><i>› Olá! Me chamo Fernanda ✧˖°.*</i></h3>
     </td>
   </tr>
   <tr>
