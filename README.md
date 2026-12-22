@@ -1,6 +1,6 @@
 <img src="./capa.jpeg" width="100%" height="220" alt="Banner">
 
-<h3 align="center"><em>"I have no special talent. I am only passionately curious."</em> — Albert Einstein</h3>
+<h3 align="center"><em>"The scientists of today think deeply instead of clearly."</em> — Nikola Tesla</h3>
 
 
 ---
