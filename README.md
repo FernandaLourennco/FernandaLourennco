@@ -49,7 +49,7 @@ Olá! Me chamo Fernanda Lourenço. Sou graduanda em Análise e Desenvolvimento d
 ### Conecte-se Comigo
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/fernanda-lourenco1"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/fernandalourennco"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"></a>
   &nbsp;
   <a href="mailto:fernandalourennco01@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Gmail"></a>
 </p>
